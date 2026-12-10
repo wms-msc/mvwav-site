@@ -1,0 +1,14 @@
+Px437 IBM VGA 8x16
+From The Ultimate Oldschool PC Font Pack v2.2 (2020) by VileR
+https://int10h.org/oldschool-pc-fonts/
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+This copy was obtained from the susam/pcface redistribution of the official pack
+(int10h.org download is currently behind a captcha from this environment).
+
+Derivative (2026-11-30): added a true Latin capital A with acute (U+00C1, glyph Aacute)
+by combining the existing A with a 2-pixel DOS acute that fits the font's 1200-unit
+ascent (the full 3-pixel É accent would clip). The original cmap mapped U+00C1 to
+the CP437 inverted exclamation mark (exclamdown), so "Á" rendered as a missing box.
+Family name unchanged so the app font still loads. This modified font is licensed
+under CC BY-SA 4.0 as required by the original.

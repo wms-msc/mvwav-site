@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>mv.wav — the Martha's Vineyard music hub</title>
+<meta name="description" content="mv.wav: one hub for Martha's Vineyard music, live shows, and gear.">
+<meta name="theme-color" content="#13569D">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mv.wav">
+<meta property="og:title" content="mv.wav — the Martha's Vineyard music hub">
+<meta property="og:description" content="Island Shuffle radio, every MV show in one list, island artists, and Island Music 2.0.">
+<meta property="og:url" content="https://mvwav-preview.onrender.com/">
+<meta property="og:image" content="https://mvwav-preview.onrender.com/assets/og-logo.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="mv.wav logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mvwav-preview.onrender.com/assets/og-logo.jpg">
+<link rel="apple-touch-icon" href="assets/og-logo.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css?v=1796943113">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#/" aria-label="mv.wav home">
+      <img src="assets/logo-circle.png" width="48" height="48" alt="">
+      <span class="brand-t">mv.wav</span>
+    </a>
+    <div class="top-r">
+      <button class="btn compact" id="menuBtn" aria-expanded="false" aria-controls="nav">MENU</button>
+      <button class="btn compact" id="cartBtn" aria-label="Open cart"><span class="ico" data-ico="cart" data-s="16"></span><span id="cartN">0</span></button>
+      <button class="btn compact" id="modeBtn" aria-label="Invert colors">LIGHT</button>
+    </div>
+    <nav id="nav" class="nav" aria-label="Main"></nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="foot wrap">
+  <img src="assets/seagull.png" alt="" class="gull">
+  <p>mv.wav &mdash; Martha's Vineyard music hub.</p>
+  <p class="muted">Font: Px437 IBM VGA 8x16 by VileR, CC BY-SA 4.0 (<a href="assets/FONT-ATTRIBUTION.txt">attribution</a>).</p>
+</footer>
+
+<div id="player" class="player" role="region" aria-label="Music player">
+  <div class="wrap pl-in">
+    <div class="pl-info">
+      <div class="pl-tag"><span class="ico" data-ico="notes" data-s="16"></span> <span class="pl-tag-t">NOW PLAYING ON ISLAND SHUFFLE RADIO</span></div>
+      <div class="pl-title" id="plTitle">&gt; TUNE IN</div>
+      <a class="pl-artist" id="plArtist" href="#/artists"></a>
+    </div>
+    <div class="pl-ctl">
+      <button class="ib primary" id="plPlay" aria-label="Play"><span class="ico" data-ico="play" data-s="22"></span></button>
+      <div class="pl-vd"><div class="vol"><span class="ico" data-ico="notes" data-s="16" aria-hidden="true"></span><input type="range" class="vr" id="plVol" min="0" max="100" value="80" aria-label="Volume" title="VOLUME"><button class="ib sm2 like" id="plLike" aria-pressed="false" aria-label="Like this song" title="LIKE"><svg class="heart" viewBox="0 0 16 16" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path class="heart-fill" d="M2 2h4v1h1v1h2V3h1V2h4v1h1v4h-1v1h-1v1h-1v1h-1v1h-1v1H8v1H7v-1H6v-1H5v-1H4V9H3V8H2V7H1V3h1z"/><path class="heart-line" fill-rule="evenodd" d="M2 2h4v1h1v1h2V3h1V2h4v1h1v4h-1v1h-1v1h-1v1h-1v1h-1v1H8v1H7v-1H6v-1H5v-1H4V9H3V8H2V7H1V3h1zM3 3H2v4h1v1h1v1h1v1h1v1h1v1h2v-1h1v-1h1V9h1V8h1V7h1V3h-1v1h-2v1H9v1H7V5H6V4H4V3z"/></svg></button></div><span class="discwrap" id="plDiscWrap"><span class="discroll" id="plDiscRoll"><img class="disc" id="plDisc" src="assets/disc.png" width="48" height="48" alt="" aria-hidden="true" draggable="false"></span></span></div>
+      <a class="btn solid sm" id="plTip" href="#/artists">[ TIP ARTIST ]</a>
+    </div>
+    <div class="pl-bar">
+      <div class="bar ro" id="plBar" role="progressbar" aria-label="Track progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="bar-fill" id="plFill"></div></div>
+      <span class="pl-time" id="plTime">0:00 / 0:00</span>
+    </div>
+  </div>
+  <audio id="aud" preload="none"></audio>
+</div>
+
+<div id="drawer" class="drawer" hidden>
+  <div class="drawer-bg" data-close></div>
+  <aside class="drawer-p" role="dialog" aria-label="Cart"></aside>
+</div>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="glyphs.js"></script>
+<script src="brands.js"></script>
+<script src="socials.js"></script>
+<script src="data.js?v=1796943113"></script>
+<script src="app.js?v=1796943554"></script>
+</body>
+</html>
