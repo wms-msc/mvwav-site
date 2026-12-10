@@ -75,7 +75,7 @@ window.PRODUCTS = [
   };
 })();
 // Island Music 2.0 pickup: no fixed spot yet. Seán arranges the details after a reservation. No address is shown.
-// When a real spot exists, replace this list with { id, name } entries and mirror them in server/mvwav-store.js (PICKUP_LOCATIONS).
+// When a real spot exists, replace this list with { id, name } entries and mirror them in the private backend (PICKUP_LOCATIONS).
 window.PICKUPS = [
   { id: 'mv-arranged', name: "Pickup on Martha's Vineyard, arranged with Seán after you reserve." },
 ];
